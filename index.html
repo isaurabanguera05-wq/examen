@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen - Mis tareas pendientes</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Examen – Mis tareas pendientes</h1>
+        
+        <button class="btn-add" id="openModalBtn">➕ Agregar tarea</button>
+
+        <!-- Modal -->
+        <div id="addModal" class="modal">
+            <div class="modal-content">
+                <h3>Agregar nueva tarea</h3>
+
+                <label>Nombre de la tarea:</label>
+                <input type="text" id="taskName" placeholder="Nombre de la tarea">
+
+                <label>Prioridad:</label>
+                <select id="taskPriority">
+                    <option value="Alta">Alta</option>
+                    <option value="Media">Media</option>
+                    <option value="Baja">Baja</option>
+                </select>
+
+                <div class="modal-buttons">
+                    <button class="btn btn-success" id="addTaskBtn">Agregar</button>
+                    <button class="btn btn-cancel" id="cancelBtn">Cancelar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Pendientes (<span id="pending-count">0</span>)</h2>
+            <div id="pending-tasks" class="tasks-list"></div>
+        </div>
+
+        <div class="section">
+            <h2>Realizadas (<span id="completed-count">0</span>)</h2>
+            <div id="completed-tasks" class="tasks-list"></div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
